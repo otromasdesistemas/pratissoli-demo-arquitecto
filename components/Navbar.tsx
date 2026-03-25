@@ -63,8 +63,7 @@ export default function Navbar() {
             </span>
             <span
               className="font-dm font-light mt-0.5 transition-colors duration-500"
-              style={{ color: scrolled ? "var(--text-muted)" : "rgba(255,255,255,0.5)" }}
-              style={{ fontSize: "0.5625rem", letterSpacing: "0.18em", textTransform: "uppercase" }}
+              style={{ color: scrolled ? "var(--text-muted)" : "rgba(255,255,255,0.5)", fontSize: "0.5625rem", letterSpacing: "0.18em", textTransform: "uppercase" }}
             >
               Arquitectura · Buenos Aires
             </span>

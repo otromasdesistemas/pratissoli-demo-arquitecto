@@ -236,8 +236,7 @@ export default function Hero() {
           initial="hidden"
           animate="visible"
           className="font-dm font-light max-w-md mb-10 leading-relaxed"
-          style={{ color: "rgba(255,255,255,0.7)" }}
-          style={{ fontSize: "0.9375rem" }}
+          style={{ color: "rgba(255,255,255,0.7)", fontSize: "0.9375rem" }}
         >
           Diseño y dirección de obra para viviendas en CABA y GBA.
           Cada proyecto parte de entender cómo vivís.
@@ -255,8 +254,7 @@ export default function Hero() {
             onMouseEnter={() => setArrowHover(true)}
             onMouseLeave={() => setArrowHover(false)}
             className="inline-flex items-center gap-2 font-dm font-light hover:text-[var(--gold)] transition-colors duration-300"
-            style={{ color: "rgba(255,255,255,0.9)" }}
-            style={{ fontSize: "0.8125rem", letterSpacing: "0.12em", textTransform: "uppercase" }}
+            style={{ color: "rgba(255,255,255,0.9)", fontSize: "0.8125rem", letterSpacing: "0.12em", textTransform: "uppercase" }}
           >
             <span>Ver portfolio</span>
             <span

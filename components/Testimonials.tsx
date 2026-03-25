@@ -71,7 +71,7 @@ export default function Testimonials() {
                 style={{ fontSize: "4rem", lineHeight: 0.7, opacity: 0.35 }}
                 aria-hidden
               >
-                "
+                &ldquo;
               </span>
 
               {/* Quote */}

@@ -53,8 +53,8 @@ export default function About() {
             lineHeight: 1.15,
           }}
         >
-          "Me interesa lo que ya está ahí: la huella del tiempo, la lógica original de la planta,
-          los materiales que quedan cuando sacás el revestimiento."
+          &ldquo;Me interesa lo que ya está ahí: la huella del tiempo, la lógica original de la planta,
+          los materiales que quedan cuando sacás el revestimiento.&rdquo;
         </blockquote>
       </m.div>
 
